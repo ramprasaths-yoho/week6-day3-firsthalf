@@ -1,0 +1,6 @@
+method,chunks,avg_tokens,max_tokens,min_tokens,% ending at sentence end
+Fixed 256/32,52,255.4,256,226,5.8
+Fixed 512/50,26,496.2,512,100,7.7
+Sentence 512,24,466.8,514,209,100.0
+Recursive 512/50 (chars),94,132.1,265,56,16.0
+Recursive 512/50 (tokens),26,486.9,505,469,15.4
